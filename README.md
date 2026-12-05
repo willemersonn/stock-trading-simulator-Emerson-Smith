@@ -23,10 +23,11 @@ python main.py
 ```
 In Google Colab:
 ```
-!git clone https://github.com/<your-username>/stock-trading-simulator.git
-%cd stock-trading-simulator
-!python main.py
+!git clone https://github.com/willemersonn/stock-trading-simulator-Emerson-Smith.git
+%cd stock-trading-simulator-Emerson-Smith
+%run main.py
 ```
+
 Tip: choose option **7** (simulate ~500 orders), then option **8** to see the full report.
 
 ## Project structure
