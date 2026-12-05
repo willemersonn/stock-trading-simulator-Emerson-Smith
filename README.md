@@ -22,11 +22,10 @@ pip install pandas
 python main.py
 ```
 In Google Colab:
-```
-!git clone https://github.com/willemersonn/stock-trading-simulator-Emerson-Smith.git
-%cd stock-trading-simulator-Emerson-Smith
-%run main.py
-```
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/willemersonn/stock-trading-simulator-Emerson-Smith/blob/main/BTE_320_Final_Colab.ipynb)
+
+Click the button above, then go to **Runtime → Run all**.
 
 Tip: choose option **7** (simulate ~500 orders), then option **8** to see the full report.
 
